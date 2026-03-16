@@ -1,0 +1,14 @@
+# build files
+*.exe
+*.o
+*.obj
+
+# logs
+*.log
+
+# editor
+.vscode/
+
+# temp files
+*.tmp
+*.cache
